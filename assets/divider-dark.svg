@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 18" width="880" height="18" role="presentation">
   <defs>
-    <linearGradient id="div-fade-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1f3352" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#1f3352" stop-opacity="0.8"/>
-      <stop offset="75%" stop-color="#1f3352" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#1f3352" stop-opacity="0"/>
+    <linearGradient id="div-fade-dark" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="880" y2="0">
+      <stop offset="0%" stop-color="#223758" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#223758" stop-opacity="0.9"/>
+      <stop offset="82%" stop-color="#223758" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#223758" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="0" y1="9" x2="412" y2="9" stroke="url(#div-fade-dark)" stroke-width="1"/>
-  <line x1="468" y1="9" x2="880" y2="9" stroke="url(#div-fade-dark)" stroke-width="1"/>
-  <path d="M 412 9 H 426 L 432 5 H 435" fill="none" stroke="#d8a348" stroke-opacity="0.65" stroke-width="1.25" stroke-linecap="round"/>
+  <line x1="0" y1="9" x2="412" y2="9" stroke="url(#div-fade-dark)" stroke-width="1.2"/>
+  <line x1="468" y1="9" x2="880" y2="9" stroke="url(#div-fade-dark)" stroke-width="1.2"/>
+  <path d="M 412 9 H 426 L 432 5 H 435" fill="none" stroke="#d8a348" stroke-opacity="0.7" stroke-width="1.25" stroke-linecap="round"/>
   <circle cx="440" cy="9" r="3.5" fill="#0d1117" stroke="#d8a348" stroke-width="1.25"/>
   <circle cx="440" cy="9" r="1.25" fill="#5ab3ff"/>
-  <path d="M 445 13 H 448 L 454 9 H 468" fill="none" stroke="#d8a348" stroke-opacity="0.65" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M 445 13 H 448 L 454 9 H 468" fill="none" stroke="#d8a348" stroke-opacity="0.7" stroke-width="1.25" stroke-linecap="round"/>
 </svg>
