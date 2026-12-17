@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-I'm a Technical Program Manager on <img src="./assets/google-g.svg" alt="Google" width="14" height="14" /> **Google**'s Applied AI & Engineering team, based in Reston, VA. Day to day, I work on cloud infrastructure and compliance automation for regulated environments (FedRAMP High, IL5, NIST 800-53) so teams aren't stuck doing six months of manual audit prep for every deployment.
+I'm a Technical Program Manager on <a href="https://github.com/google"><img src="./assets/google-g.svg" alt="Google" width="14" height="14" /> <strong>Google</strong></a>'s Applied AI & Engineering team, based in Reston, VA. Day to day, I work on cloud infrastructure and compliance automation for regulated environments (FedRAMP High, IL5, NIST 800-53) so teams aren't stuck doing six months of manual audit prep for every deployment.
 
 Outside of work I've been deep in agentic memory and automation: figuring out how to give agents persistent context across long-running tasks and connect them to email, chat, tickets, and repos without turning the whole thing into noise. Google Cloud is what pulled me into infrastructure in the first place, and I still spend a lot of my free time messing with local models, SQLite-backed memory layers, and multi-agent harnesses.
 
