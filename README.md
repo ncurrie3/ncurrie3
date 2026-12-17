@@ -7,21 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nathancurrie.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-website-light.svg" />
-      <img alt="nathancurrie.com" src="./assets/btn-website-dark.svg" height="38" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/nathancurrie1/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
-      <img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="38" />
-    </picture>
-  </a>
+  <a href="https://nathancurrie.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-website-light.svg" /><img alt="nathancurrie.com" src="./assets/btn-website-dark.svg" height="38" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/nathancurrie1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="38" /></picture></a>
 </p>
 
 <p align="center">
