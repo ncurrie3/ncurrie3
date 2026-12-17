@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 226" width="880" height="226" role="img" aria-label="Nathan Currie - Google - currently: Building agentic memory + automation systems">
+  <defs>
+    <pattern id="pcb-grid-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.9" fill="#5ab3ff" fill-opacity="0.14"/>
+    </pattern>
+    <radialGradient id="glow-dark" cx="76%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#5ab3ff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0a1322" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1729"/>
+      <stop offset="100%" stop-color="#09111e"/>
+    </linearGradient>
+    <style>
+      @keyframes signalFlow {
+        0% { stroke-dashoffset: 400; opacity: 0.2; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.2; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.15); }
+      }
+      .trace-signal {
+        stroke-dasharray: 28 372;
+        animation: signalFlow 3.4s linear infinite;
+      }
+      .status-halo {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: statusPulse 2.4s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="878" height="224" rx="16" fill="url(#card-bg-dark)" stroke="#1f3352" stroke-width="1.5"/>
+  <rect x="2" y="2" width="876" height="222" rx="15" fill="url(#pcb-grid-dark)"/>
+  <rect x="2" y="2" width="876" height="222" rx="15" fill="url(#glow-dark)"/>
+
+  <!-- Subtle top-left PCB corner trace -->
+  <path d="M 18 1 H 72 L 82 11" fill="none" stroke="#d8a348" stroke-opacity="0.35" stroke-width="1.25" stroke-linecap="round"/>
+
+  <!-- Signature circuit trace + animated signal -->
+  <path d="M 338 58 H 582 L 606 82 H 688" fill="none" stroke="#d8a348" stroke-opacity="0.65" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="trace-signal" d="M 338 58 H 582 L 606 82 H 688" fill="none" stroke="#5ab3ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="696" cy="82" r="5.5" fill="#09111e" stroke="#d8a348" stroke-width="1.75"/>
+  <circle cx="696" cy="82" r="2" fill="#5ab3ff"/>
+
+  <!-- Display name & subtitle -->
+  <text x="38" y="74" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', serif" font-size="40" font-weight="600" letter-spacing="-0.4" fill="#e3ebf5">Nathan Currie</text>
+  <text x="38" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#96acc8">Technical Program Manager  ·  Applied AI &amp; Engineering  ·  Reston, VA</text>
+
+  <!-- Google badge pill -->
+  <rect x="724" y="40" width="120" height="36" rx="18" fill="#060b15" stroke="#223758" stroke-width="1.25"/>
+  <g transform="translate(741, 49) scale(0.75)">
+    <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+    <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+    <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+    <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+  </g>
+  <text x="769" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e3ebf5">Google</text>
+
+  <!-- Inset status strip -->
+  <rect x="36" y="148" width="808" height="46" rx="10" fill="#060b15" stroke="#1b2d47" stroke-width="1.25"/>
+  <circle class="status-halo" cx="60" cy="171" r="8" fill="#3fb950" fill-opacity="0.22"/>
+  <circle cx="60" cy="171" r="4.2" fill="#3fb950"/>
+  <text x="80" y="176">
+    <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#d8a348">currently:</tspan>
+    <tspan dx="10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#e3ebf5">Building agentic memory + automation systems</tspan>
+  </text>
+</svg>
